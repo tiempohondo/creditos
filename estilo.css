@@ -1,0 +1,51 @@
+:root {
+  --fondo: #f6f3ee;
+  --texto: #1f1c18;
+  --suave: #6b6359;
+  --linea: #ddd5c9;
+  --acento: #a8650f;
+  --tarjeta: #fffdf9;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #12110f;
+    --texto: #ece6dc;
+    --suave: #a39a8d;
+    --linea: #2e2a25;
+    --acento: #e3a13b;
+    --tarjeta: #1a1815;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+main { max-width: 860px; margin: 0 auto; padding: 32px 16px 48px; }
+header { border-bottom: 1px solid var(--linea); padding-bottom: 20px; margin-bottom: 24px; }
+h1 { font-size: clamp(1.6rem, 4vw, 2.3rem); line-height: 1.2; margin: 4px 0 8px; letter-spacing: -0.01em; }
+h2 { font-size: 1.2rem; margin: 40px 0 8px; }
+.ep { color: var(--acento); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.8rem; margin: 0; }
+.meta, .nota { color: var(--suave); margin: 0 0 12px; }
+.n { color: var(--suave); font-weight: 400; font-size: 0.95rem; }
+a { color: var(--acento); text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 0.95rem; }
+ul, ol { padding-left: 1.3em; }
+li { margin: 6px 0; overflow-wrap: anywhere; }
+cite { font-style: normal; }
+.lista, .fuentes { font-size: 0.95rem; }
+.temas { columns: 2 220px; }
+.volver { margin: 0 0 16px; font-size: 0.95rem; }
+.episodios { list-style: none; padding: 0; }
+.episodios a {
+  display: block; padding: 16px; margin: 0 0 12px;
+  background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 8px;
+  color: var(--texto); text-decoration: none;
+}
+.episodios a:hover { border-color: var(--acento); }
+.episodios .ep { display: block; margin-bottom: 4px; }
+footer { max-width: 860px; margin: 0 auto; padding: 16px; color: var(--suave); font-size: 0.85rem; border-top: 1px solid var(--linea); }

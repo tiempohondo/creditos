@@ -1,0 +1,557 @@
+{
+ "episodio": "EP001",
+ "titulo": "Los neandertales desaparecieron. Su ADN sigue en ti",
+ "fecha_creditos": "2026-12-13",
+ "transparencia": [
+  "Narración con voz sintética (ElevenLabs).",
+  "Algunas reconstrucciones e ilustraciones se generaron con IA (ChatGPT) y se rotulan en pantalla como «Reconstrucción» o «Ilustración»: no son imágenes reales.",
+  "Las cifras y afirmaciones proceden de los estudios científicos publicados que se citan abajo."
+ ],
+ "licencias": {
+  "CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/",
+  "CC BY 3.0": "https://creativecommons.org/licenses/by/3.0/",
+  "CC BY 3.0 de": "https://creativecommons.org/licenses/by/3.0/de/",
+  "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/",
+  "CC0": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "commons": [
+  {
+   "titulo": "Gibraltar 1 skull cast",
+   "autor": "Velatrix",
+   "licencia": "CC0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AGibraltar_1_skull_cast.jpg"
+  },
+  {
+   "titulo": "PSM V44 D645 Skull from the cave of engis",
+   "autor": "Autor desconocido",
+   "licencia": "Public domain",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3APSM_V44_D645_Skull_from_the_cave_of_engis.jpg"
+  },
+  {
+   "titulo": "Le Moustier skull in Neues Museum Berlin",
+   "autor": "Gary Todd",
+   "licencia": "CC0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ALe_Moustier_skull_in_Neues_Museum_Berlin.jpg"
+  },
+  {
+   "titulo": "Cross-section Sima de los Huesos",
+   "autor": "UtaUtaNapishtim",
+   "licencia": "Public domain",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ACross-section_Sima_de_los_Huesos.jpg"
+  },
+  {
+   "titulo": "Sima de los Huesos - Cranium 17",
+   "autor": "Nohemi Sala et al.",
+   "licencia": "CC BY 4.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ASima_de_los_Huesos_-_Cranium_17.png"
+  },
+  {
+   "titulo": "Neanderthal excavation site",
+   "autor": "Notjake13",
+   "licencia": "Public domain",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ANeanderthal_excavation_site.JPG"
+  },
+  {
+   "titulo": "Drone footage of the megaliths of the Altai Mountains",
+   "autor": "4K Ultra HD Video",
+   "licencia": "CC BY 3.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ADrone_footage_of_the_megaliths_of_the_Altai_Mountains.webm"
+  },
+  {
+   "titulo": "Elephas antiquus Rom (cropped)",
+   "autor": "Diagram Lajard",
+   "licencia": "CC0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AElephas_antiquus_Rom_%28cropped%29.JPG"
+  },
+  {
+   "titulo": "Palaeoloxodon antiquus Geiseltal 1994",
+   "autor": "DagdaMor",
+   "licencia": "CC BY 4.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3APalaeoloxodon_antiquus_Geiseltal_1994.jpg"
+  },
+  {
+   "titulo": "Cone Pinus pinea 01",
+   "autor": "Kateryna Martyniuk",
+   "licencia": "CC BY 4.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ACone_Pinus_pinea_01.jpg"
+  },
+  {
+   "titulo": "Calving of Margerie Glacier video",
+   "autor": "gails_pictures (Flickr)",
+   "licencia": "CC BY 2.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ACalving_of_Margerie_Glacier_video.webm"
+  },
+  {
+   "titulo": "Reid Glacier in Alaska",
+   "autor": "Matt Zimmerman",
+   "licencia": "CC BY 2.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AReid_Glacier_in_Alaska.webm"
+  },
+  {
+   "titulo": "Lamplugh Glacier timelapse",
+   "autor": "Matt Zimmerman",
+   "licencia": "CC BY 2.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ALamplugh_Glacier_timelapse.webm"
+  },
+  {
+   "titulo": "Warner Wetlands big sky time-lapse video",
+   "autor": "Bureau of Land Management Oregon and Washington",
+   "licencia": "CC BY 2.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AWarner_Wetlands_big_sky_time-lapse_video.webm"
+  },
+  {
+   "titulo": "Plains bison in North Dakota",
+   "autor": "Temo B",
+   "licencia": "CC BY 3.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3APlains_bison_in_North_Dakota.webm"
+  },
+  {
+   "titulo": "Campfire at night - Claytor Lake State Park - video",
+   "autor": "Virginia State Parks",
+   "licencia": "CC BY 2.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ACampfire_at_night_-_Claytor_Lake_State_Park_-_video.webm"
+  },
+  {
+   "titulo": "La Pasiega-Galeria A-Tectiformes",
+   "autor": "José-Manuel Benito Álvarez (Locutus Borg)",
+   "licencia": "Public domain",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ALa_Pasiega-Galeria_A-Tectiformes.png"
+  },
+  {
+   "titulo": "Fragment of red pigment, ocher - Museo Egizio (Turin) S 9927 p01",
+   "autor": "Autor indicado en la página del archivo",
+   "licencia": "CC0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AFragment_of_red_pigment%2C_ocher_-_Museo_Egizio_%28Turin%29_S_9927_p01.jpg"
+  },
+  {
+   "titulo": "Entrada Maltravieso",
+   "autor": "Tirolitirola (Wikimedia Commons)",
+   "licencia": "Public domain",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AEntrada_Maltravieso.JPG"
+  },
+  {
+   "titulo": "Planina Cave, Slovenia (Planinska jama)",
+   "autor": "allergyforsun",
+   "licencia": "CC BY 3.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3APlanina_Cave%2C_Slovenia_%28Planinska_jama%29.ogv"
+  },
+  {
+   "titulo": "Postojna Cave, Slovenia 2019",
+   "autor": "NEW media",
+   "licencia": "CC BY 3.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3APostojna_Cave%2C_Slovenia_2019.webm"
+  },
+  {
+   "titulo": "Ilsenhöhle, Ranis, Südhöhle, 151004, ako",
+   "autor": "Ansgar Koreng",
+   "licencia": "CC BY 3.0 de",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AIlsenh%C3%B6hle%2C_Ranis%2C_S%C3%BCdh%C3%B6hle%2C_151004%2C_ako.jpg"
+  },
+  {
+   "titulo": "Ranis site plan and main West profile of the 2016–2022 excavation",
+   "autor": "Dorothea Mylopotamitaki, Marcel Weiss, Helen Fewlass, Elena Irene Zavala, Hélène Rougier, Arev Pelin Sümer, Mateja Hajdinjak, Geoff M. Smith, Karen Ruebens, Virginie Sinet-Mathiot, Sarah Pederzani, Elena Essel, Florian S. Harking, Huan Xia, Jakob Hansen, André Kirchner, Tobias Lauer, Mareike Stahlschmidt, Michael Hein, Sahra Talamo, Lukas Wacker, Harald Meller, Holger Dietl, Jörg Orschiedt, Jesper V. Olsen, Hugo Zeberg, Kay Prüfer, Johannes Krause, Matthias Meyer, Frido Welker, Shannon P. McPherron, Tim Schüler, Jean-Jacques Hublin",
+   "licencia": "CC BY 4.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ARanis_site_plan_and_main_West_profile_of_the_2016%E2%80%932022_excavation.jpg"
+  },
+  {
+   "titulo": "Le Rhône au niveau du parc de la Feyssine",
+   "autor": "GwadaGone",
+   "licencia": "CC BY 4.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ALe_Rh%C3%B4ne_au_niveau_du_parc_de_la_Feyssine.webm"
+  },
+  {
+   "titulo": "Villeurbanne - Rhône - Seuil de Caluire - Depuis la berge nord",
+   "autor": "Romainbehar",
+   "licencia": "CC0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AVilleurbanne_-_Rh%C3%B4ne_-_Seuil_de_Caluire_-_Depuis_la_berge_nord.ogv"
+  },
+  {
+   "titulo": "Human karyotype with bands and sub-bands",
+   "autor": "Mikael Häggström, M.D.",
+   "licencia": "CC0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AHuman_karyotype_with_bands_and_sub-bands.png"
+  },
+  {
+   "titulo": "Illumina MiSeq sequencer",
+   "autor": "Konrad Förstner",
+   "licencia": "CC0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AIllumina_MiSeq_sequencer.jpg"
+  },
+  {
+   "titulo": "First 8K Video from Space - Ultra HD VP9",
+   "autor": "NASA",
+   "licencia": "Public domain",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AFirst_8K_Video_from_Space_-_Ultra_HD_VP9.webm"
+  },
+  {
+   "titulo": "Life in the Lab- Working with malaria parasites",
+   "autor": "yourgenome",
+   "licencia": "CC BY 3.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ALife_in_the_Lab-_Working_with_malaria_parasites.webm"
+  },
+  {
+   "titulo": "Walking through black mustard (33968946622)",
+   "autor": "Santa Monica Mountains National Recreation Area",
+   "licencia": "Public domain",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AWalking_through_black_mustard_%2833968946622%29.webm"
+  },
+  {
+   "titulo": "Sunrise Timelapse (30174294051)",
+   "autor": "ShenandoahNPS",
+   "licencia": "Public domain",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ASunrise_Timelapse_%2830174294051%29.webm"
+  },
+  {
+   "titulo": "Paris lockdown",
+   "autor": "jean-luc perreard",
+   "licencia": "CC BY 3.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AParis_lockdown.webm"
+  },
+  {
+   "titulo": "Naples - Campi Flegrei caldera cluster",
+   "autor": "Jesse Allen and Robert Simmon",
+   "licencia": "Public domain",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ANaples_-_Campi_Flegrei_caldera_cluster.jpg"
+  },
+  {
+   "titulo": "Veduta sui Campi Flegrei",
+   "autor": "Dr.Conati at Italian Wikipedia",
+   "licencia": "Public domain",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AVeduta_sui_Campi_Flegrei.jpg"
+  },
+  {
+   "titulo": "Morgengrauen am Yasur Vulkan",
+   "autor": "roland lubiger",
+   "licencia": "CC BY 3.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AMorgengrauen_am_Yasur_Vulkan.webm"
+  },
+  {
+   "titulo": "Sunrise on Bezymianny Volcanic Eruption (CIRA 2024-07-24 - nolabels)",
+   "autor": "Himawari imagery: CSU/CIRA & JMA/JAXA",
+   "licencia": "Public domain",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ASunrise_on_Bezymianny_Volcanic_Eruption_%28CIRA_2024-07-24_-_nolabels%29.webm"
+  },
+  {
+   "titulo": "Hakkōda fumarole activity",
+   "autor": "Mccunicano",
+   "licencia": "Public domain",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AHakk%C5%8Dda_fumarole_activity.webm"
+  },
+  {
+   "titulo": "Landschaftsschutzgebiet Volkspark Rehberge lub 2026-01-03 snowing",
+   "autor": "Lukas Beck",
+   "licencia": "CC BY 4.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ALandschaftsschutzgebiet_Volkspark_Rehberge_lub_2026-01-03_snowing.webm"
+  },
+  {
+   "titulo": "Dying Light on Okanagan Mountain",
+   "autor": "Extemporalist",
+   "licencia": "CC0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ADying_Light_on_Okanagan_Mountain.webm"
+  },
+  {
+   "titulo": "Soil Profile Containing an Argillic Horizon",
+   "autor": "Cjrufe",
+   "licencia": "CC0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3ASoil_Profile_Containing_an_Argillic_Horizon.jpg"
+  },
+  {
+   "titulo": "Misc pollen",
+   "autor": "Dartmouth College Electron Microscope Facility",
+   "licencia": "Public domain",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AMisc_pollen.jpg"
+  },
+  {
+   "titulo": "Female Hairy-legged Flower Bee. Anthophora plumipes",
+   "autor": "gails_pictures (Flickr)",
+   "licencia": "CC BY 2.0",
+   "enlace": "https://commons.wikimedia.org/wiki/File%3AFemale_Hairy-legged_Flower_Bee._Anthophora_plumipes.webm"
+  },
+  {
+   "titulo": "Geographical distribution of Neanderthal archaeological sites and genome-wide distribution of Neanderthal alleles in the genomes of ancient modern humans",
+   "autor": "Hajdinjak et al. 2021 (Nature)",
+   "licencia": "CC BY 4.0",
+   "enlace": "https://commons.wikimedia.org/?curid=105580967"
+  },
+  {
+   "titulo": "Lala Lake, Romania – 4K Aerial",
+   "autor": "Marian Cepeha",
+   "licencia": "CC BY 3.0",
+   "enlace": "https://commons.wikimedia.org/?curid=141584284"
+  },
+  {
+   "titulo": "Postojna Caves, Slovenia in Ultra 4k",
+   "autor": "Le Monde en Vidéo",
+   "licencia": "CC BY 3.0",
+   "enlace": "https://commons.wikimedia.org/?curid=64770300"
+  },
+  {
+   "titulo": "Mit der DNA-Sequenzierung zur Erbgut-Entschlüsselung",
+   "autor": "ZDF/Terra X",
+   "licencia": "CC BY 4.0",
+   "enlace": "https://commons.wikimedia.org/?curid=103499661"
+  }
+ ],
+ "otros": [
+  {
+   "titulo": "Blue Marble: Next Generation",
+   "autor": "NASA Earth Observatory",
+   "licencia": "Dominio público (EE. UU.)",
+   "enlace": "https://earthobservatory.nasa.gov/features/BlueMarble",
+   "nota": "El uso de material de NASA no implica su respaldo."
+  },
+  {
+   "titulo": "Earth at Night (Suomi NPP/VIIRS)",
+   "autor": "NASA",
+   "licencia": "Dominio público (EE. UU.)",
+   "enlace": "https://images.nasa.gov/",
+   "nota": "El uso de material de NASA no implica su respaldo."
+  },
+  {
+   "titulo": "Datos cartográficos",
+   "autor": "Natural Earth",
+   "licencia": "Dominio público",
+   "enlace": "https://www.naturalearthdata.com/"
+  },
+  {
+   "titulo": "Sonidos de ambiente",
+   "autor": "Duisterwho, HECKFRICKER y dwightsabeast (Freesound)",
+   "licencia": "CC0",
+   "enlace": "https://freesound.org/"
+  }
+ ],
+ "musica": {
+  "autor": "Kevin MacLeod (incompetech.com)",
+  "licencia": "CC BY 4.0",
+  "enlace": "https://incompetech.com/",
+  "temas": [
+   "Night Vigil",
+   "Lost Frontier",
+   "Stormfront",
+   "Echoes of Time v2",
+   "Interloper",
+   "Peaceful Desolation",
+   "Long Note Three",
+   "Gathering Darkness",
+   "Touching Moments Two - Higher"
+  ]
+ },
+ "fuentes": [
+  {
+   "id": "S01",
+   "referencia": "Higham T. et al. (2014). The timing and spatiotemporal patterning of Neanderthal disappearance",
+   "revista": "Nature 512:306-309",
+   "enlace": "https://doi.org/10.1038/nature13621"
+  },
+  {
+   "id": "S02",
+   "referencia": "Prüfer K. et al. (2017). A high-coverage Neandertal genome from Vindija Cave in Croatia",
+   "revista": "Science 358:655-658",
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6185897"
+  },
+  {
+   "id": "S03",
+   "referencia": "Chen L. et al. (2020). Identifying and Interpreting Apparent Neanderthal Ancestry in African Individuals",
+   "revista": "Cell 180:677-687.e16",
+   "enlace": "https://doi.org/10.1016/j.cell.2020.01.012"
+  },
+  {
+   "id": "S04",
+   "referencia": "Iasi L.N.M. et al. (2024). Neanderthal ancestry through time: Insights from genomes of ancient and present-day humans",
+   "revista": "Science 386:eadq3010",
+   "enlace": "https://doi.org/10.1126/science.adq3010"
+  },
+  {
+   "id": "S05",
+   "referencia": "Sümer A.P. et al. (2025). Earliest modern human genomes constrain timing of Neanderthal admixture",
+   "revista": "Nature 638:711-717",
+   "enlace": "https://doi.org/10.1038/s41586-024-08420-x"
+  },
+  {
+   "id": "S06",
+   "referencia": "Zeberg H., Pääbo S. (2020). The major genetic risk factor for severe COVID-19 is inherited from Neanderthals",
+   "revista": "Nature 587:610-612",
+   "enlace": "https://doi.org/10.1038/s41586-020-2818-3"
+  },
+  {
+   "id": "S07",
+   "referencia": "Zeberg H., Pääbo S. (2021). A genomic region associated with protection against severe COVID-19 is inherited from Neandertals",
+   "revista": "PNAS 118:e2026309118",
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7936282"
+  },
+  {
+   "id": "S08",
+   "referencia": "Meyer M. et al. (2016). Nuclear DNA sequences from the Middle Pleistocene Sima de los Huesos hominins",
+   "revista": "Nature 531:504-507",
+   "enlace": "https://doi.org/10.1038/nature17405"
+  },
+  {
+   "id": "S09",
+   "referencia": "Skov L. et al. (2022). Genetic insights into the social organization of Neanderthals",
+   "revista": "Nature 610:519-525",
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9581778"
+  },
+  {
+   "id": "S10",
+   "referencia": "Dannemann M., Kelso J. (2017). The Contribution of Neanderthals to Phenotypic Variation in Modern Humans",
+   "revista": "Am. J. Hum. Genet. 101:578-589",
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5630192"
+  },
+  {
+   "id": "S11",
+   "referencia": "Hoffmann D.L. et al. (2018). U-Th dating of carbonate crusts reveals Neandertal origin of Iberian cave art",
+   "revista": "Science 359:912-915",
+   "enlace": "https://doi.org/10.1126/science.aap7778"
+  },
+  {
+   "id": "S12",
+   "referencia": "Jaubert J. et al. (2016). Early Neanderthal constructions deep in Bruniquel Cave in southwestern France",
+   "revista": "Nature 534:111-114",
+   "enlace": "https://doi.org/10.1038/nature18291"
+  },
+  {
+   "id": "S14",
+   "referencia": "Vaesen K. et al. (2019). Inbreeding, Allee effects and stochasticity might be sufficient to account for Neanderthal extinction",
+   "revista": "PLOS ONE 14:e0225117",
+   "enlace": "https://doi.org/10.1371/journal.pone.0225117"
+  },
+  {
+   "id": "S15",
+   "referencia": "Slimak L. et al. (2022). Modern human incursion into Neanderthal territories 54,000 years ago at Mandrin, France",
+   "revista": "Science Advances 8:eabj9496",
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8827661"
+  },
+  {
+   "id": "S17",
+   "referencia": "Fu Q. et al. (2015). An early modern human from Romania with a recent Neanderthal ancestor",
+   "revista": "Nature 524:216-219",
+   "enlace": "https://doi.org/10.1038/nature14558"
+  },
+  {
+   "id": "S18",
+   "referencia": "Slon V. et al. (2018). The genome of the offspring of a Neanderthal mother and a Denisovan father",
+   "revista": "Nature 561:113-116",
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6130845"
+  },
+  {
+   "id": "S19",
+   "referencia": "Sankararaman S. et al. (2014). The genomic landscape of Neanderthal ancestry in present-day humans",
+   "revista": "Nature 507:354-357",
+   "enlace": "https://doi.org/10.1038/nature12961"
+  },
+  {
+   "id": "S20",
+   "referencia": "Vernot B., Akey J.M. (2014). Resurrecting surviving Neandertal lineages from modern human genomes",
+   "revista": "Science 343:1017-1021",
+   "enlace": "https://doi.org/10.1126/science.1245938"
+  },
+  {
+   "id": "S22",
+   "referencia": "Zeberg H. et al. (2020). A Neanderthal Sodium Channel Increases Pain Sensitivity in Present-Day Humans",
+   "revista": "Current Biology 30:3465-3469.e4",
+   "enlace": "https://doi.org/10.1016/j.cub.2020.06.045"
+  },
+  {
+   "id": "S23",
+   "referencia": "Gaudzinski-Windheuser S. et al. (2023). Hunting and processing of straight-tusked elephants 125.000 years ago",
+   "revista": "Science Advances 9:eadd8186",
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9891704/"
+  },
+  {
+   "id": "S25",
+   "referencia": "Black B.A. et al. (2015). Campanian Ignimbrite volcanism, climate, and the final decline of the Neanderthals",
+   "revista": "Geology 43:411-414",
+   "enlace": "https://doi.org/10.1130/G36514.1"
+  },
+  {
+   "id": "S26",
+   "referencia": "Kolobova K.A. et al. (2020). Archaeological evidence for two separate dispersals of Neanderthals into southern Siberia",
+   "revista": "PNAS 117:2879-2885",
+   "enlace": "https://doi.org/10.1073/pnas.1918047117"
+  },
+  {
+   "id": "S27",
+   "referencia": "Smithsonian Human Origins Program. Homo neanderthalensis",
+   "revista": "Ficha de museo (secundaria)",
+   "enlace": "https://humanorigins.si.edu/evidence/human-fossils/species/homo-neanderthalensis"
+  },
+  {
+   "id": "S29",
+   "referencia": "Prüfer K. et al. (2014). The complete genome sequence of a Neanderthal from the Altai Mountains",
+   "revista": "Nature 505:43-49",
+   "enlace": "https://doi.org/10.1038/nature12886"
+  },
+  {
+   "id": "S31",
+   "referencia": "Vernot B. et al. (2016). Excavating Neandertal and Denisovan DNA from the genomes of Melanesian individuals",
+   "revista": "Science 352:235-239",
+   "enlace": "https://doi.org/10.1126/science.aad9416"
+  },
+  {
+   "id": "S32",
+   "referencia": "Faux P. et al. (2023). Neanderthal introgression in SCN9A impacts mechanical pain sensitivity",
+   "revista": "Communications Biology 6:958",
+   "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10564861"
+  },
+  {
+   "id": "S33",
+   "referencia": "Giaccio B. et al. (2017). High-precision 14C and 40Ar/39Ar dating of the Campanian Ignimbrite (Y-5)…",
+   "revista": "Scientific Reports 7:45940",
+   "enlace": "https://doi.org/10.1038/srep45940"
+  },
+  {
+   "id": "S34",
+   "referencia": "Lowe J. et al. (2012). Volcanic ash layers illuminate the resilience of Neanderthals and early modern humans to natural hazards",
+   "revista": "PNAS 109:13532-13537",
+   "enlace": "https://doi.org/10.1073/pnas.1204579109"
+  },
+  {
+   "id": "S35",
+   "referencia": "Zilhão J. et al. (2020). Last Interglacial Iberian Neandertals as fisher-hunter-gatherers",
+   "revista": "Science 367:eaaz7943",
+   "enlace": "https://doi.org/10.1126/science.aaz7943"
+  },
+  {
+   "id": "S36",
+   "referencia": "Hoffmann D.L. et al. (2018). Symbolic use of marine shells and mineral pigments by Iberian Neandertals 115,000 years ago",
+   "revista": "Science Advances 4:eaar5255",
+   "enlace": "https://doi.org/10.1126/sciadv.aar5255"
+  },
+  {
+   "id": "S37",
+   "referencia": "Henry A.G. et al. (2011). Microfossils in calculus demonstrate consumption of plants and cooked foods in Neanderthal diets",
+   "revista": "PNAS 108:486-491",
+   "enlace": "https://doi.org/10.1073/pnas.1016868108"
+  },
+  {
+   "id": "S38",
+   "referencia": "Power R.C. et al. (2018). Dental calculus indicates widespread plant use within the stable Neanderthal dietary niche",
+   "revista": "J. Hum. Evol. 119:27-41",
+   "enlace": "https://doi.org/10.1016/j.jhevol.2018.02.009"
+  },
+  {
+   "id": "S39",
+   "referencia": "Hunt C.O. et al. (2023). Shanidar et ses fleurs? Reflections on the palynology of the Neanderthal 'Flower Burial' hypothesis",
+   "revista": "J. Archaeol. Sci. 159:105822",
+   "enlace": "https://doi.org/10.1016/j.jas.2023.105822"
+  },
+  {
+   "id": "S40",
+   "referencia": "White R. et al. (2020). Still no archaeological evidence that Neanderthals created Iberian cave art",
+   "revista": "J. Hum. Evol. 144:102640",
+   "enlace": "https://doi.org/10.1016/j.jhevol.2019.102640"
+  },
+  {
+   "id": "S41",
+   "referencia": "Hoffmann D.L. et al. (2020). Response to White et al.'s reply…",
+   "revista": "J. Hum. Evol. 144:102810",
+   "enlace": "https://doi.org/10.1016/j.jhevol.2020.102810"
+  },
+  {
+   "id": "S43",
+   "referencia": "AABA (American Association of Biological Anthropologists) (2019). AAPA Statement on Race and Racism",
+   "revista": "American Journal of Physical Anthropology 169(3):400-402",
+   "enlace": "https://bioanth.org/about/aaba-statement-on-race-racism/"
+  }
+ ]
+}
